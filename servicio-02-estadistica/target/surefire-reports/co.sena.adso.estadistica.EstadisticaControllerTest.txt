@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: co.sena.adso.estadistica.EstadisticaControllerTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.123 s -- in co.sena.adso.estadistica.EstadisticaControllerTest
